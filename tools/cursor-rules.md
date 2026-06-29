@@ -1,13 +1,13 @@
 # Cursor Setup for Domain Experts
 
-Cursor reads a file called `.cursorrules` from the root of your project and applies it to every AI interaction in that project. This is where you paste your instructions — once, per project.
-
 ## How to set it up
 
-1. Open your project in Cursor
-2. In the root folder of your project, create a new file named `.cursorrules`
-3. Paste the block below into that file
-4. Save it — Cursor picks it up automatically, no restart needed
+1. Open Cursor
+2. Go to **Settings** (top right corner) → **Rules for AI**
+3. Paste the instruction block below into the text field
+4. Save — Cursor applies it to every conversation automatically
+
+That's it. No files to create, no folders to touch.
 
 ---
 
@@ -49,8 +49,4 @@ No such thing as a stupid question: Actively encourage me to ask when something 
 
 ---
 
-## Tips
-
-- The `.cursorrules` file applies to the whole project — every chat in that project will follow these rules
-- You can have different `.cursorrules` files in different projects, so you can customize per context
-- Replace `[describe your field]` with your actual background before saving
+Replace `[describe your field]` with your actual background before saving.

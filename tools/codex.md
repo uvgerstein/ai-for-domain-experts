@@ -1,22 +1,13 @@
 # Codex Setup for Domain Experts
 
-OpenAI Codex CLI lets you set a system prompt that applies to every session. This is where you paste your instructions.
-
 ## How to set it up
 
-When starting a Codex session, pass your instructions as the system prompt using the `--system-prompt` flag, or set them in your Codex configuration file.
+1. Go to [chatgpt.com](https://chatgpt.com) and open **Codex** from the left sidebar
+2. Start a new task, then click the **System prompt** field at the top
+3. Paste the instruction block below
+4. Codex will apply it to that session
 
-**Option 1: Inline when starting a session**
-
-```bash
-codex --system-prompt "$(cat system-prompt.md)"
-```
-
-Save the instruction block below as `system-prompt.md` in your project, then use the command above to start Codex with it applied.
-
-**Option 2: Set it in your Codex config**
-
-Add the instruction block to your Codex configuration so it applies to every session automatically. See the [Codex CLI documentation](https://github.com/openai/codex) for your config file location.
+For every new session, paste the block once at the start. Codex doesn't currently save a global system prompt, so this takes a few seconds each time.
 
 ---
 
@@ -60,7 +51,4 @@ No such thing as a stupid question: Actively encourage me to ask when something 
 
 ---
 
-## Tips
-
-- Replace `[describe your field]` with your actual background before saving
-- Saving the block as a `system-prompt.md` file in your project lets you version-control it and reuse it across sessions
+Replace `[describe your field]` with your actual background before pasting.
