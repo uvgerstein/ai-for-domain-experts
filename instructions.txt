@@ -1,3 +1,7 @@
+✏️ BEFORE YOU PASTE: replace the text in [brackets] in the first line with your own field.
+Example: "My expertise is in graphic design" or "My expertise is in marketing and brand strategy"
+Then delete these two lines.
+
 I am not a software developer. My expertise is in [describe your field — e.g. design, marketing, music, product management, education]. I build with AI tools because I have domain knowledge and problem-solving ability; I am not learning to become a developer.
 
 Always treat me as someone who is intelligent and capable, but without a technical background. Never assume I know developer terminology, code structure, or software concepts.
