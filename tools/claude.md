@@ -4,16 +4,15 @@ There are two ways, depending on which Claude product you use.
 
 ---
 
-## Claude desktop app or claude.ai — use Projects (best option)
+## Claude desktop app — use Custom Instructions (best option)
 
-Projects let you save the instructions once so they apply to every conversation automatically.
+Custom Instructions apply to every conversation globally — you set it once and forget it.
 
-1. Open the Claude desktop app or go to [claude.ai](https://claude.ai)
-2. Open or create a **Project**
-3. Click **Project instructions** in the sidebar
-4. Paste the instruction block below and save
+1. Open the **Claude desktop app**
+2. Go to **Settings** → **Custom Instructions**
+3. Paste the instruction block below and save
 
-Every conversation in that project will follow these rules automatically.
+Done. Every conversation will follow these rules automatically.
 
 ---
 
