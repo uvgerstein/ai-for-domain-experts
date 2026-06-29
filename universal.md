@@ -1,6 +1,6 @@
 # Universal AI Instructions for Domain Experts
 
-Copy the block below and paste it into your AI tool's system prompt, custom instructions, or project context. Once it's there, you don't need to do anything else — the AI will apply these rules to every conversation automatically.
+Copy the block below and paste it into your AI tool's system prompt, custom instructions, or project context. Once it's there, you don't need to do anything else. The AI will apply these rules to every conversation automatically.
 
 For tool-specific instructions on where to paste, see the [`tools/`](./tools/) folder.
 
