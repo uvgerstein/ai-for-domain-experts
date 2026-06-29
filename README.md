@@ -25,28 +25,43 @@ This is for:
 
 ---
 
-## Quick start
+## Three ways to use this
 
-There are three ways to use the instructions — pick whichever fits how you work:
+---
 
-**Option 1 — Paste in your app's settings (recommended)**
-One-time setup. The instructions apply to every session automatically.
-→ [Cursor](./tools/cursor-rules.md) · [Claude desktop app](./tools/claude.md) · [Codex](./tools/codex.md)
+### 1. Paste in the chat
+The quickest way to get started. Copy `about-me-for-ai.txt` and paste it at the start of any new chat before describing your task.
 
-**Option 2 — Paste in the chat**
-Copy the instructions and paste them at the start of a new conversation, before you describe your task. Works with any AI tool.
-→ [Copy the instructions](./instructions.txt)
+⚠️ **Note:** AI tools don't carry memory between chats. Once you close the chat, the instructions are gone and you'll need to paste them again next time.
 
-**Option 3 — Save as a file in your project folder**
-Download `instructions.txt` and drop it into your project folder. Useful if you want the instructions to live with a specific project rather than globally.
-→ [Download instructions.txt](./instructions.txt)
+→ [Copy about-me-for-ai.txt](./about-me-for-ai.txt)
+
+---
+
+### 2. Paste in your tool's settings
+A one-time setup that applies automatically to every session — no need to paste anything each time.
+
+⚠️ **Caveat:** This is a global setting, meaning it applies to everything you do in that tool, not just coding projects. If you also use the same AI tool for writing emails, brainstorming, or other tasks, it will always respond in non-dev mode. That may or may not be what you want.
+
+→ [Cursor](./tools/cursor-rules.md) · [Claude](./tools/claude.md) · [Codex](./tools/codex.md)
+
+---
+
+### 3. Save as a file in your project folder *(most powerful)*
+Download `about-me-for-ai.txt` and drop it into your project folder. At the start of each session, paste this single line into the chat:
+
+> *"Read about-me-for-ai.txt in this folder and use it as your guide for how to communicate with me on this project."*
+
+The AI reads the file and applies it for the whole session. The instructions live with the project — specific, portable, and reusable across sessions without touching your global settings.
+
+→ [Download about-me-for-ai.txt](./about-me-for-ai.txt)
 
 ---
 
 ## What's in this repo
 
-- **[`instructions.txt`](./instructions.txt)** — the instruction block, plain text, ready to paste or download
-- **[`tools/`](./tools/)** — step-by-step setup for Cursor, Claude, and Codex
+- **[`about-me-for-ai.txt`](./about-me-for-ai.txt)** — the instruction block, plain text, ready to paste or download
+- **[`tools/`](./tools/)** — step-by-step setup for Cursor, Claude, and Codex (for option 2)
 - **[`prompts.md`](./prompts.md)** — go-to prompts for when you need the AI to slow down or explain itself mid-session
 
 ---
