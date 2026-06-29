@@ -1,6 +1,6 @@
 # AI for Domain Experts
 
-Make AI coding assistants communicate like you're not a developer — because you're not. You're an expert in another field.
+Make AI coding assistants communicate like you're not a developer, because you're not, but you're an expert in your own field.
 
 ---
 
@@ -14,7 +14,7 @@ This repository gives you a ready-to-paste instruction block that fixes that. Pa
 
 ## Who this is for
 
-You understand the problem better than most developers. You have taste, domain knowledge, and a clear vision of what you're trying to build. But the moment the AI starts talking technical, you're lost.
+You understand the problem better than most developers. You have taste, domain knowledge, and a clear vision of what you're trying to build. But the moment the AI starts talking technical, you're lost. I know this because It happened to me too many times.
 
 This is for:
 - Designers who want to build, not just design
@@ -27,41 +27,44 @@ This is for:
 
 ## Quick start
 
-**1. Pick your tool**
+There are three ways to use the instructions — pick whichever fits how you work:
 
-| Tool | Instructions |
-|---|---|
-| Cursor | [`tools/cursor-rules.md`](./tools/cursor-rules.md) |
-| Claude (claude.ai or Claude Code) | [`tools/claude.md`](./tools/claude.md) |
-| Codex CLI | [`tools/codex.md`](./tools/codex.md) |
-| Other / universal | [`universal.md`](./universal.md) |
+**Option 1 — Paste in your app's settings (recommended)**
+One-time setup. The instructions apply to every session automatically.
+→ [Cursor](./tools/cursor-rules.md) · [Claude desktop app](./tools/claude.md) · [Codex](./tools/codex.md)
 
-**2. Copy the instruction block** from the file for your tool
+**Option 2 — Paste in the chat**
+Copy the instructions and paste them at the start of a new conversation, before you describe your task. Works with any AI tool.
+→ [Copy the instructions](./instructions.txt)
 
-**3. Paste it** into your tool's system prompt, custom instructions, or project context (each file explains exactly where)
-
-That's it. The AI will apply these rules to every conversation automatically.
+**Option 3 — Save as a file in your project folder**
+Download `instructions.txt` and drop it into your project folder. Useful if you want the instructions to live with a specific project rather than globally.
+→ [Download instructions.txt](./instructions.txt)
 
 ---
 
 ## What's in this repo
 
-- **[`universal.md`](./universal.md)** — the core instruction block, tool-agnostic. Start here if your tool isn't listed above.
-- **[`tools/`](./tools/)** — tool-specific setup guides for Cursor, Claude, and Codex CLI
-- **[`prompts.md`](./prompts.md)** — a cheat sheet of go-to prompts for when you need the AI to slow down, explain itself, or change approach mid-session
+- **[`instructions.txt`](./instructions.txt)** — the instruction block, plain text, ready to paste or download
+- **[`tools/`](./tools/)** — step-by-step setup for Cursor, Claude, and Codex
+- **[`prompts.md`](./prompts.md)** — go-to prompts for when you need the AI to slow down or explain itself mid-session
 
 ---
 
-## The philosophy
+## The Big Idea
 
-Domain experts bring something developers often can't — the ability to see the real problem before the technical one. You know what good looks like in your field. You know what the user actually needs. You know when something is wrong even if you can't say why in code terms.
+This resource makes you and the AI develop a shared language which you both understand and agree upon, so your expertise can do the work it's supposed to do.
 
-This resource doesn't make you a developer. It makes the AI meet you where you are, so your expertise can do the work it's supposed to do.
+Domain experts are adopting AI tools to do their work. These tools were built mainly to solve coding problems. But you're not a developer, you can't write Swift or Python code to save your life. 
+However, You do know what good looks like in your field and what excellent looks like, and that's where you want to get. You know what the user actually needs. You know when something is wrong even if you can't say why in code terms.
+
 
 ---
 
 ## About
 
-Built by [Yuvi Gerstein](https://www.linkedin.com/in/yuvigerstein) — musician, product thinker, and someone who has built Telegram bots, AI workshops, invoicing automation, and more, without a developer background. The tools changed; the expertise was always there.
+Built by [Yuvi Gerstein](https://www.linkedin.com/in/yuvigerstein) — Musician, maker and builder with AI tools, Music Director at Simply Guitar. This new world of AI building excites me just as playing the guitar used to when I was a kid. It's the ultimate toy, but with infinite possibilities. 
+
+My one goal is to help people embrace this new future we're living in with a little less fear and more joy.
 
 Contributions welcome — see [`CONTRIBUTING.md`](./CONTRIBUTING.md).
