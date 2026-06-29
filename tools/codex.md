@@ -2,12 +2,11 @@
 
 ## How to set it up
 
-1. Go to [chatgpt.com](https://chatgpt.com) and open **Codex** from the left sidebar
-2. Start a new task, then click the **System prompt** field at the top
-3. Paste the instruction block below
-4. Codex will apply it to that session
+1. Open the **Codex desktop app**
+2. Go to **Settings** → **Personalization** → **Custom Instructions**
+3. Paste the instruction block below and save
 
-For every new session, paste the block once at the start. Codex doesn't currently save a global system prompt, so this takes a few seconds each time.
+That's it. Codex applies these instructions to every session automatically.
 
 ---
 
