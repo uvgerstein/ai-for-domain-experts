@@ -1,13 +1,25 @@
 # Claude Setup for Domain Experts
 
-## How to set it up
+There are two ways, depending on which Claude product you use.
 
-1. Go to [claude.ai](https://claude.ai) and open or create a **Project**
-2. Click **Project instructions** (top of the project sidebar)
-3. Paste the instruction block below and save
-4. Every conversation inside that project will follow these rules automatically
+---
 
-That's it.
+## Claude desktop app or claude.ai — use Projects (best option)
+
+Projects let you save the instructions once so they apply to every conversation automatically.
+
+1. Open the Claude desktop app or go to [claude.ai](https://claude.ai)
+2. Open or create a **Project**
+3. Click **Project instructions** in the sidebar
+4. Paste the instruction block below and save
+
+Every conversation in that project will follow these rules automatically.
+
+---
+
+## CoWork — paste at the start of each task
+
+CoWork doesn't have a persistent instructions slot yet, so paste the block once at the beginning of each new task or chat, before you describe what you want to do.
 
 ---
 
