@@ -42,6 +42,6 @@ Use [`prompts.md`](./prompts.md) when the AI gets too technical or moves too fas
 
 ## About
 
-Built by [Yuvi Gerstein](https://www.linkedin.com/in/yuvigerstein), a musician and maker building with AI tools.
+Built by [Yuvi Gerstein](https://www.linkedin.com/in/yuvigerstein), a musician and maker, music director at [Simply](https://www.hellosimply.com/), building with AI tools.
 
 Contributions welcome. See [`CONTRIBUTING.md`](./CONTRIBUTING.md).
