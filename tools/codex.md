@@ -8,7 +8,7 @@ Use this if you want Codex to explain plans and changes in plain English.
 2. Open **Settings**
 3. Open **Personalization**
 4. Open **Custom Instructions**
-5. Paste [`about-me-for-ai.txt`](../about-me-for-ai.txt)
+5. Paste the contents of [`about-me-for-ai.txt`](../about-me-for-ai.txt)
 6. Save
 
 Now Codex should use this style in new sessions.

@@ -1,6 +1,6 @@
 # Contributing
 
-This resource is for people who build with AI but are not software developers.
+This resource is for non-developer builders using AI at startups, companies, and creative teams.
 
 Keep everything short, practical, and beginner-friendly.
 

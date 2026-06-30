@@ -1,4 +1,4 @@
-# Prompt Cheat Sheet for Domain Experts
+# Prompt Cheat Sheet For Non-Developer Builders
 
 Paste these when the AI moves too fast or gets too technical.
 
@@ -19,7 +19,7 @@ Paste these when the AI moves too fast or gets too technical.
 
 ## When I'm Lost
 
-- "I don't understand what [term] means in this context. Give me a non-tech analogy."
+- "I don't understand what [term] means in this context. Give me a non-tech example."
 - "Am I understanding this correctly: [restate in your own words]?"
 - "Start over and explain that from the beginning, assuming I have no technical background."
 - "Explain this with a real-world example."

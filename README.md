@@ -1,44 +1,52 @@
-# AI for Domain Experts
+# AI for Non-Developer Builders
 
-Make AI coding tools explain themselves in plain English.
+AI coding tools can make capable people feel lost. Not because you are not technical enough. Because the tool is speaking developer language.
 
-These tools often talk like you are a developer. This repo helps you tell them: explain the plan, avoid jargon, and let me make the important decisions.
+This repo gives the AI better instructions. Paste them once and it will explain the plan, avoid jargon, and ask before important decisions.
 
-You do not need the terminal. You do not need to know code. Copy one file, paste it into your AI tool, and start working.
+For creators, product people, designers, marketers, musicians, founders, operators, content leads, and anyone building with AI at a startup or company.
 
-## Best Way To Start
+## Start Here
 
 1. Open [`about-me-for-ai.txt`](./about-me-for-ai.txt)
-2. Replace the text in brackets with your field
-3. Copy the whole file
-4. Paste it into your tool's instructions
+2. Copy the whole file as-is
+3. Paste it into your AI tool's instructions
+4. Start a new chat
 
-Setup guides:
+That is enough. No terminal. No code setup. No required editing.
+
+## Optional: Tell It What You Do
+
+You can add one sentence about your work before you paste.
+
+Examples:
+
+- I am a product manager.
+- I am a brand designer.
+- I run marketing at a startup.
+- I am a musician building creative tools.
+- I am a founder building internal workflows.
+
+This helps the AI choose better examples, but the instructions still work without it.
+
+## Where To Paste It
 
 - [Claude](./tools/claude.md)
 - [Codex](./tools/codex.md)
 - [Cursor](./tools/cursor-rules.md)
 
-## Another Easy Option
+## For Repeat Projects
 
-Paste [`about-me-for-ai.txt`](./about-me-for-ai.txt) at the start of a new chat.
-
-This is fastest, but you need to do it again in each new chat.
-
-## Project Folder Option
-
-For one specific project, add one of these files to the project folder:
+If you are working inside a project folder, you can also use:
 
 - [`AGENTS.md`](./AGENTS.md) for Codex and Cursor
 - [`CLAUDE.md`](./CLAUDE.md) for Claude Code
 
-Then start a chat and say:
+If you do not know what a project folder is, skip this.
 
-> Read the instruction file in this folder and follow it.
+## When The AI Gets Too Technical
 
-## Helpful Prompts
-
-Use [`prompts.md`](./prompts.md) when the AI gets too technical or moves too fast.
+Use [`prompts.md`](./prompts.md) to slow it down or take back control.
 
 ## About
 

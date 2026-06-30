@@ -7,7 +7,7 @@ Use this if you want Cursor to slow down and explain what it is doing.
 1. Open Cursor
 2. Open **Cursor Settings**
 3. Open **Rules**
-4. Paste [`about-me-for-ai.txt`](../about-me-for-ai.txt) into your user rules
+4. Paste the contents of [`about-me-for-ai.txt`](../about-me-for-ai.txt) into your user rules
 5. Save
 
 Now Cursor should use this style in new chats.

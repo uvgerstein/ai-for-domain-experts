@@ -8,7 +8,7 @@ Use this if you want Claude to remember how to talk to you.
 2. Open **Settings**
 3. Open **Profile**
 4. Find **Instructions for Claude**
-5. Paste [`about-me-for-ai.txt`](../about-me-for-ai.txt)
+5. Paste the contents of [`about-me-for-ai.txt`](../about-me-for-ai.txt)
 6. Save
 
 Now Claude should use this style in new chats.
@@ -20,7 +20,7 @@ Use this if you want the instructions only for one project.
 1. Open your Claude project
 2. Open the project settings
 3. Find **Project instructions**
-4. Paste [`about-me-for-ai.txt`](../about-me-for-ai.txt)
+4. Paste the contents of [`about-me-for-ai.txt`](../about-me-for-ai.txt)
 5. Save
 
 ## Claude Code
