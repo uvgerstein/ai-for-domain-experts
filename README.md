@@ -2,7 +2,8 @@
 
 AI coding tools can make capable people feel lost. Not because you are not technical enough. Because the tool is speaking developer language.
 
-This repo gives the AI better instructions. Paste them once and it will explain the plan, avoid jargon, and ask before important decisions.
+This repository gives the AI better instructions.
+Paste them once and it will explain the plan, avoid jargon, and ask before important decisions.
 
 For creators, product people, designers, marketers, musicians, founders, operators, content leads, and anyone building with AI at a startup or company.
 
@@ -13,7 +14,7 @@ For creators, product people, designers, marketers, musicians, founders, operato
 3. Paste it into your AI tool's instructions
 4. Start a new chat
 
-That is enough. No terminal. No code setup. No required editing.
+That is enough to get started working with an AI which would understand you and your needs.
 
 ## Optional: Tell It What You Do
 
