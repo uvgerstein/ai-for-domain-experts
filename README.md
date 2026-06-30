@@ -1,11 +1,32 @@
 # AI for Non-Developer Builders
 
-AI coding tools can make capable people feel lost. Not because you are not technical enough. Because the tool is speaking developer language.
+You're not the problem. 
+The AI just keeps talking to you like you're a developer. Yuck!
 
 This repository gives the AI better instructions.
-Paste them once and it will explain the plan, avoid jargon, and ask before important decisions.
+Paste them once and it will explain the plan, avoid scary jargon, and ask before important decisions.
 
-For creators, product people, designers, marketers, musicians, founders, operators, content leads, and anyone building with AI at a startup or company.
+For creators, product people, designers, marketers, musicians, founders, operators, content leads, and anyone building with AI.
+
+## Before and After
+
+Without these instructions:
+
+> "Install the dependency and update the environment config."
+
+With these instructions:
+
+> "I need to add one extra tool the project relies on, then update the settings file that tells the app how to run."
+
+Same instruction. Different language.
+
+## What People Say
+
+"I thought I was the problem. This made me realize it's not me, it's how I prepare the AI to talk to me." Alon G.
+
+"I was intimidated using the Codex app. Pasting this into the instructions helps me talk to my AI as a colleague, not a scary dev person." Julia H.
+
+"It sounds so simple, but it actually changes the way it feels to build something." David R.
 
 ## Start Here
 
