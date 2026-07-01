@@ -10,15 +10,17 @@ For creators, product people, designers, marketers, musicians, founders, operato
 
 ## Before and After
 
-Without these instructions:
+This changes how the AI talks back to you.
 
-> "Install the dependency and update the environment config."
+Without these instructions, the AI might say:
 
-With these instructions:
+> "Add the package, update the env vars, patch the config, and rerun the build."
 
-> "I need to add one extra tool the project relies on, then update the settings file that tells the app how to run."
+With these instructions, the AI should say:
 
-Same instruction. Different language.
+> "No worries. I need to do three small setup steps: add one extra tool, write down the app's settings, and check that everything still runs. Think of it like adding a new pedal to a guitar setup: first we plug it in, then we set the knobs, then we play a chord to make sure it sounds right."
+
+Same work. Much easier to understand.
 
 ## What People Say
 
