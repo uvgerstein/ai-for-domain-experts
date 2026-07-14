@@ -21,8 +21,12 @@ async function loadMainInstruction() {
 
 async function copyText(text) {
   if (navigator.clipboard && window.isSecureContext) {
-    await navigator.clipboard.writeText(text);
-    return;
+    try {
+      await navigator.clipboard.writeText(text);
+      return;
+    } catch (error) {
+      // Use the fallback below when clipboard permission is unavailable.
+    }
   }
 
   const textArea = document.createElement("textarea");
@@ -32,8 +36,12 @@ async function copyText(text) {
   textArea.style.top = "-999px";
   document.body.appendChild(textArea);
   textArea.select();
-  document.execCommand("copy");
+  const copied = document.execCommand("copy");
   document.body.removeChild(textArea);
+
+  if (!copied) {
+    throw new Error("Copy command failed");
+  }
 }
 
 function setButtonMessage(button, message) {
